@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Three.js Examples - Laura Dayren</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="dibujo.png">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-dark shadow-sm">
+        <div class="container-fluid">
+            <span class="navbar-brand">
+            Three.js Control Demos
+            </span>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="container mt-4">
+
+        <div class="row">
+
+            <!-- MINECRAFT -->
+            <div class="col-md-6">
+                <h5 class="demo-title">
+                    Voxel FPS (Minecraft)
+                </h5>
+
+                <div id="minecraft" class="demo"></div>
+            </div>
+
+            <!-- MAP -->
+            <div class="col-md-6">
+                <h5 class="demo-title">
+                    Map Controls
+                </h5>
+
+                <div id="map" class="demo"></div>
+            </div>
+
+            <!-- ORBIT -->
+            <div class="col-md-6">
+                <h5 class="demo-title">
+                    Orbit Controls
+                </h5>
+
+                <div id="orbit" class="demo"></div>
+            </div>
+
+            <!-- POINTER -->
+            <div class="col-md-6">
+                <h5 class="demo-title">
+                    Pointer Lock (FPS Style)
+                </h5>
+
+                <div id="pointer" class="demo"></div>
+            </div>
+
+            <!-- TRANSFORM -->
+            <div class="col-md-12">
+                <h5 class="demo-title">
+                    Transform Controls (Gizmo Editor)
+                </h5>
+
+                <div id="transform" class="demo"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer-custom">
+        Desarrollado por:
+        <strong>
+            Laura Dayren Elizalde Morales ISC
+        </strong>
+    </footer>
+
+    <!-- IMPORTMAP THREE.JS -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <!-- MAIN -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+
+</html>
